@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 290" width="100%" height="100%">
+  <defs>
+    <filter id="badge-shadow" x="-8%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.12"/>
+    </filter>
+    <!-- Symbole étoile à 5 branches -->
+    <g id="star">
+      <polygon points="0,-10 2.9,-3.1 10,-3.1 4.5,1.5 6.8,8.5 0,4.2 -6.8,8.5 -4.5,1.5 -10,-3.1 -2.9,-3.1" fill="#FFFFFF"/>
+    </g>
+    <clipPath id="inner-badge-clip">
+      <rect x="10" y="10" width="400" height="270" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <!-- Fond blanc et contour extérieur du badge -->
+  <rect x="4" y="4" width="412" height="282" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3" filter="url(#badge-shadow)"/>
+
+  <!-- Intérieur du badge avec découpe diagonale -->
+  <g clip-path="url(#inner-badge-clip)">
+    <!-- Zone supérieure : Bleu Nuit / Marine -->
+    <polygon points="10,10 410,10 410,85 10,175" fill="#0C2340"/>
+
+    <!-- Zone inférieure : Bleu Turquoise / Ciel -->
+    <polygon points="10,175 410,85 410,280 10,280" fill="#009CD8"/>
+
+    <!-- Ligne de séparation fine blanche -->
+    <line x1="10" y1="175" x2="410" y2="85" stroke="#FFFFFF" stroke-width="2.5" opacity="0.9"/>
+
+    <!-- Constellation d'étoiles blanches (The Stars) -->
+    <g transform="translate(36, 40) scale(1.15)"><use href="#star"/></g>
+    <g transform="translate(68, 32) scale(1.3)"><use href="#star"/></g>
+    <g transform="translate(100, 48) scale(1.1)"><use href="#star"/></g>
+    <g transform="translate(34, 76) scale(1.1)"><use href="#star"/></g>
+    <g transform="translate(68, 80) scale(1.35)"><use href="#star"/></g>
+    <g transform="translate(42, 115) scale(1.1)"><use href="#star"/></g>
+    <g transform="translate(74, 124) scale(1.2)"><use href="#star"/></g>
+
+    <!-- Typographie : ECOLE INTERNATIONALE THE STARS -->
+    <text x="250" y="70" text-anchor="middle" fill="#FFFFFF" font-family="'Georgia', 'Times New Roman', serif" font-weight="900" font-size="36" letter-spacing="4">ECOLE</text>
+    
+    <text x="210" y="145" text-anchor="middle" fill="#FFFFFF" font-family="'Georgia', 'Times New Roman', serif" font-weight="900" font-size="28" letter-spacing="3.5">INTERNATIONALE</text>
+    
+    <text x="210" y="235" text-anchor="middle" fill="#FFFFFF" font-family="'Georgia', 'Times New Roman', serif" font-weight="900" font-size="40" letter-spacing="5">THE STARS</text>
+  </g>
+
+  <!-- Bordure intérieure blanche de finition -->
+  <rect x="10" y="10" width="400" height="270" rx="10" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+</svg>

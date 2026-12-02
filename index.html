@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ketcha MBASSANI · Portfolio Cybersécurité & Réseaux (BTS SIO SISR)</title>
+    <meta name="description" content="Portfolio professionnel de Ketcha MBASSANI, étudiante en BTS SIO option SISR à H3 Hitema Paris. Passionnée de cybersécurité et d'administration des réseaux et systèmes.">
+    <meta name="author" content="Ketcha MBASSANI">
+
+    <!-- Favicon SVG Or Métallique -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23B8860B'/%3E%3Cstop offset='50%25' stop-color='%23D4AF37'/%3E%3Cstop offset='100%25' stop-color='%23F59E0B'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-weight='800' font-size='28' text-anchor='middle' fill='%23FFFFFF'%3EKM%3C/text%3E%3C/svg%3E">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Barre de progression de lecture or liquide -->
+    <div id="scroll-progress-bar" aria-hidden="true"></div>
+
+    <!-- Arrière-plan Canvas Réseau & Circuits Dorés Animés sur toute la page -->
+    <canvas id="network-canvas" aria-hidden="true"></canvas>
+    <div class="circuit-decor-left" aria-hidden="true">
+        <svg width="100%" height="100%" viewBox="0 0 320 900" preserveAspectRatio="xMinYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g stroke="#D4AF37" stroke-width="1.4" stroke-opacity="0.32" stroke-linecap="round">
+                <path d="M0 90 H85 L145 150 H210"/>
+                <path d="M0 190 H60 L120 250 H175 L220 295 H268"/>
+                <path d="M0 320 H95 L155 380 H215"/>
+                <path d="M0 460 H70 L135 525 H190 L245 580 H285"/>
+                <path d="M0 640 H110 L170 700 H235"/>
+                <path d="M0 780 H75 L130 835 H195"/>
+            </g>
+            <!-- Flux lumineux dorés circulant dans les pistes -->
+            <g fill="none" stroke-width="2" stroke-linecap="round">
+                <path class="pcb-pulse pcb-delay-1" d="M0 90 H85 L145 150 H210" stroke="#F59E0B"/>
+                <path class="pcb-pulse pcb-delay-2" d="M0 190 H60 L120 250 H175 L220 295 H268" stroke="#D4AF37"/>
+                <path class="pcb-pulse pcb-delay-3" d="M0 460 H70 L135 525 H190 L245 580 H285" stroke="#F59E0B"/>
+                <path class="pcb-pulse pcb-delay-2" d="M0 640 H110 L170 700 H235" stroke="#D4AF37"/>
+            </g>
+            <!-- Nœuds terminaux dorés pulsants -->
+            <circle class="pcb-node" cx="210" cy="150" r="3.5" fill="#D4AF37"/>
+            <circle class="pcb-node pcb-delay-2" cx="268" cy="295" r="4" fill="#F59E0B"/>
+            <circle class="pcb-node pcb-delay-1" cx="215" cy="380" r="3.5" fill="#D4AF37"/>
+            <circle class="pcb-node pcb-delay-3" cx="285" cy="580" r="4" fill="#F59E0B"/>
+            <circle class="pcb-node pcb-delay-1" cx="235" cy="700" r="3.5" fill="#D4AF37"/>
+            <circle class="pcb-node pcb-delay-2" cx="195" cy="835" r="3.5" fill="#F59E0B"/>
+        </svg>
+    </div>
+    <div class="circuit-decor-right" aria-hidden="true">
+        <svg width="100%" height="100%" viewBox="0 0 320 900" preserveAspectRatio="xMaxYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g stroke="#D4AF37" stroke-width="1.4" stroke-opacity="0.32" stroke-linecap="round">
+                <path d="M320 110 H235 L175 170 H115"/>
+                <path d="M320 220 H255 L195 280 H145 L100 325 H52"/>
+                <path d="M320 360 H220 L160 420 H95"/>
+                <path d="M320 510 H245 L185 570 H130 L80 620 H38"/>
+                <path d="M320 680 H210 L150 740 H88"/>
+                <path d="M320 810 H245 L190 865 H125"/>
+            </g>
+            <g fill="none" stroke-width="2" stroke-linecap="round">
+                <path class="pcb-pulse pcb-delay-2" d="M320 110 H235 L175 170 H115" stroke="#D4AF37"/>
+                <path class="pcb-pulse pcb-delay-1" d="M320 220 H255 L195 280 H145 L100 325 H52" stroke="#F59E0B"/>
+                <path class="pcb-pulse pcb-delay-3" d="M320 510 H245 L185 570 H130 L80 620 H38" stroke="#D4AF37"/>
+                <path class="pcb-pulse pcb-delay-1" d="M320 680 H210 L150 740 H88" stroke="#F59E0B"/>
+            </g>
+            <circle class="pcb-node pcb-delay-1" cx="115" cy="170" r="3.5" fill="#D4AF37"/>
+            <circle class="pcb-node pcb-delay-3" cx="52" cy="325" r="4" fill="#F59E0B"/>
+            <circle class="pcb-node pcb-delay-2" cx="95" cy="420" r="3.5" fill="#D4AF37"/>
+            <circle class="pcb-node pcb-delay-1" cx="38" cy="620" r="4" fill="#F59E0B"/>
+            <circle class="pcb-node pcb-delay-3" cx="88" cy="740" r="3.5" fill="#D4AF37"/>
+            <circle class="pcb-node pcb-delay-2" cx="125" cy="865" r="3.5" fill="#F59E0B"/>
+        </svg>
+    </div>
+
+    <!-- ======================================================================
+         BARRE DE NAVIGATION HAUT DE GAMME EN VERRE FLOTTANT
+         ====================================================================== -->
+    <nav class="nav-wrapper" id="navbar" aria-label="Navigation principale">
+        <a href="#accueil" class="brand-emblem">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+            <span>KM</span>
+        </a>
+        <div class="nav-links">
+            <a href="#accueil" class="active">Accueil</a>
+            <a href="#presentation">Présentation</a>
+            <a href="#ecole">École</a>
+            <a href="#entreprise">Entreprise</a>
+            <a href="#competences">Compétences</a>
+            <a href="#projets">Projets</a>
+            <a href="#documents">Documents</a>
+            <a href="#veille">Veille</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <a href="assets/CV_Ketcha_MBASSANI.pdf" download="CV_Ketcha_MBASSANI.pdf" target="_blank" rel="noopener noreferrer" class="nav-btn-cv">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            <span>Mon CV</span>
+        </a>
+    </nav>
+
+    <!-- ======================================================================
+         ACCUEIL / HERO SECTION ÉPURÉE (OR MÉTALLIQUE)
+         ====================================================================== -->
+    <header class="hero" id="accueil">
+        <div class="wrap hero-container">
+            <div class="hero-main-content">
+                <div class="hero-tagline hero-stagger" style="--stagger: 0;">
+                    <i></i>
+                    <span>BTS SIO SISR • 2e Année • H3 Hitema Paris</span>
+                </div>
+
+                <h1 class="hero-title hero-stagger" style="--stagger: 1;">
+                    Ketcha MBASSANI
+                </h1>
+
+                <div class="hero-subtitle hero-stagger" style="--stagger: 2;">
+                    Étudiante en BTS SIO — Solutions d'infrastructure, systèmes et réseaux (SISR)
+                </div>
+
+                <div class="hero-motto hero-stagger" style="--stagger: 3;">
+                    <span>Créer</span>
+                    <span class="motto-dot">•</span>
+                    <span>Concevoir</span>
+                    <span class="motto-dot">•</span>
+                    <span>Sécuriser</span>
+                </div>
+
+                <p class="hero-desc hero-stagger" style="--stagger: 4;">
+                    Passionnée par la <strong>cybersécurité</strong> et l’administration des systèmes et réseaux, je souhaite poursuivre mon parcours vers les métiers de l’<strong>ingénierie en cybersécurité</strong>.
+                </p>
+
+                <div class="hero-actions hero-stagger" style="--stagger: 5;">
+                    <a href="assets/CV_Ketcha_MBASSANI.pdf" download="CV_Ketcha_MBASSANI.pdf" target="_blank" rel="noopener noreferrer" class="btn-luxury-white">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                        <span>Télécharger mon CV</span>
+                    </a>
+                    <a href="#projets" class="btn-luxury-gold">
+                        <span>Voir mes projets</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                    <a href="#contact" class="btn-luxury-white">
+                        <span>Me contacter</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    </a>
+                    <a href="#documents" class="btn-luxury-gold">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                        <span>Documents</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ==================================================================
+             PRÉSENTATION
+             ================================================================== -->
+        <section id="presentation">
+            <div class="wrap">
+                <div class="section-eyebrow">Profil</div>
+                <h2 class="section-heading">Présentation</h2>
+                <p class="section-subtext">Mon parcours s'articule autour des technologies informatiques, de l'administration des systèmes et réseaux et de la cybersécurité, des domaines qui nourrissent ma curiosité et mes ambitions professionnelles.</p>
+
+                <div class="grid-3-cols">
+                    <article class="luxury-card">
+                        <div class="card-icon-header card-icon-badge card-icon-image">
+                            <img src="assets/presentation-projet-pro.jpg" alt="Qui suis-je · Profil Cybersécurité" loading="lazy">
+                        </div>
+                        <h3 class="card-title-lg">Qui suis-je ?</h3>
+                        <p>Actuellement en deuxième année de BTS SIO, option SISR, ma formation me permet d’acquérir des compétences en administration des systèmes, gestion des réseaux et sécurisation des infrastructures informatiques. Après l’obtention de mon diplôme, je souhaite poursuivre mes études dans une école d’ingénieurs spécialisée en cybersécurité afin d’approfondir mes connaissances et de devenir ingénieure dans ce domaine.</p>
+                    </article>
+
+                    <article class="luxury-card">
+                        <div class="card-icon-header card-icon-badge card-icon-image">
+                            <img src="assets/presentation-bts-sio.jpg" alt="Diplôme BTS SIO SISR" loading="lazy">
+                        </div>
+                        <h3 class="card-title-lg">BTS SIO, option SISR</h3>
+                        <p>Le BTS Services informatiques aux organisations (SIO) est un diplôme national de niveau Bac+2 qui propose deux options : SLAM, axée sur le développement, et SISR, spécialisée dans les systèmes et les réseaux. Dans cette seconde spécialisation, la formation porte sur l’installation, l’administration et la sécurisation des infrastructures informatiques, et prépare notamment aux métiers de technicien systèmes et réseaux et d’administrateur informatique.</p>
+                    </article>
+
+                    <article class="luxury-card">
+                        <div class="card-icon-header card-icon-badge card-icon-image">
+                            <img src="assets/presentation-engagement.jpg" alt="Mon Engagement Professionnel" loading="lazy">
+                        </div>
+                        <h3 class="card-title-lg">Mon engagement</h3>
+                        <p>Mon approche de l’informatique repose sur trois principes : créer, concevoir et sécuriser. En effet, sérieuse et motivée, je souhaite contribuer à des projets concrets en mettant mes compétences au service des entreprises, notamment dans la conception de solutions adaptées, l’administration des infrastructures et le renforcement de leur sécurité, tout en continuant à développer et à renforcer mes compétences.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             ÉCOLE / FORMATIONS
+             ================================================================== -->
+        <section id="ecole" class="section-champagne">
+            <div class="wrap">
+                <div class="section-eyebrow">École</div>
+                <h2 class="section-heading">Formations</h2>
+                <p class="section-subtext">Parcours académique, diplômes préparés et établissements d'enseignement.</p>
+
+                <div class="entity-info-card" style="margin-bottom: 36px;">
+                    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 20px;">
+                        <div style="display: flex; align-items: center; gap: 16px; flex: 1 1 280px; min-width: 0;">
+                            <div class="entity-crest" title="Logo officiel H3 Hitema Paris" style="width: 84px; height: 56px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; padding: 4px; border-radius: 8px; border: 1px solid var(--border-subtle); flex-shrink: 0;">
+                                <img src="assets/logo-h3-hitema.jpg" alt="Logo H3 Hitema" style="max-height: 100%; max-width: 100%; object-fit: contain;">
+                            </div>
+                            <div class="entity-meta-text">
+                                <h3 style="font-family: var(--font-title); font-size: 1.6rem; font-weight: 800; color: var(--text-primary);">H3 Hitema Paris</h3>
+                                <p style="color: var(--gold-deep); font-weight: 700; margin-top: 2px;">École d'Informatique &amp; d'Alternance · Membre du Groupe H3 Campus</p>
+                            </div>
+                        </div>
+
+                        <a href="https://www.h3hitema.fr/" target="_blank" rel="noopener noreferrer" class="btn-luxury-white" style="align-self: flex-start; white-space: nowrap; flex-shrink: 0;">
+                            <span>Site officiel H3 Hitema</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </div>
+
+                    <p style="color: var(--text-secondary); max-width: 820px; margin-top: 14px; font-size: 0.98rem; line-height: 1.65;">
+                        H3 Hitema Paris forme les futurs experts des infrastructures systèmes, du réseau et de la cybersécurité avec un rythme d'alternance adapté (3 jours en entreprise / 2 jours à l'école) assurant une solide montée en compétences.
+                    </p>
+
+                    <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--border-subtle);">
+                        <span class="preview-status-pill" style="font-size: 0.82rem; padding: 6px 14px;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display: inline; vertical-align: -2px; margin-right: 5px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            <span>Campus Paris : 34 bis rue du Cotentin, 75015</span>
+                        </span>
+                        <a href="tel:0141330470" class="preview-status-pill" style="font-size: 0.82rem; padding: 6px 14px; text-decoration: none;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display: inline; vertical-align: -2px; margin-right: 5px;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            <span>01 41 33 04 70</span>
+                        </a>
+                        <a href="https://www.h3hitema.fr/" target="_blank" rel="noopener noreferrer" class="preview-status-pill" style="font-size: 0.82rem; padding: 6px 14px; text-decoration: none;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display: inline; vertical-align: -2px; margin-right: 5px;"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                            <span>www.h3hitema.fr</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Frise de Formation -->
+                <div class="timeline-stem">
+                    <article class="luxury-card timeline-entry">
+                        <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 14px;">
+                            <div style="width: 72px; height: 72px; min-width: 72px; flex-shrink: 0; background: #FFFFFF; border: 1.5px solid rgba(197, 160, 89, 0.4); border-radius: 14px; padding: 6px; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 14px rgba(0,0,0,0.06);" title="Logo H3 Hitema Paris">
+                                <img src="assets/logo-h3-hitema.jpg" alt="Logo H3 Hitema Paris" style="max-width: 100%; max-height: 100%; object-fit: contain;">
+                            </div>
+                            <div style="flex: 1;">
+                                <span class="timeline-date-label">2026 – 2027 (En cours)</span>
+                                <h4 class="card-title-lg" style="margin-top: 4px; margin-bottom: 3px;">BTS SIO option SISR · 2<sup>e</sup> année</h4>
+                                <p class="timeline-place-label" style="margin: 0;">H3 Hitema · Paris</p>
+                            </div>
+                        </div>
+                        <p>Approfondissement des compétences en administration des systèmes et réseaux, virtualisation, supervision des infrastructures et sécurité des systèmes d'information.</p>
+                    </article>
+
+                    <article class="luxury-card timeline-entry">
+                        <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 14px;">
+                            <div style="width: 72px; height: 72px; min-width: 72px; flex-shrink: 0; background: #FFFFFF; border: 1.5px solid rgba(197, 160, 89, 0.4); border-radius: 14px; padding: 6px; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 14px rgba(0,0,0,0.06);" title="Logo ECOR Éducation">
+                                <img src="assets/logo-ecor-education.jpg" alt="Logo ECOR Éducation" style="max-width: 100%; max-height: 100%; object-fit: contain;">
+                            </div>
+                            <div style="flex: 1;">
+                                <span class="timeline-date-label">2025 – 2026</span>
+                                <h4 class="card-title-lg" style="margin-top: 4px; margin-bottom: 3px;">BTS SIO option SISR · 1<sup>re</sup> année</h4>
+                                <p class="timeline-place-label" style="margin: 0;">ECOR Éducation · Nanterre</p>
+                            </div>
+                        </div>
+                        <p>Acquisition des fondamentaux en réseaux et systèmes : adressage IPv4/IPv6, configuration des équipements Cisco, administration Linux et Windows Server, initiation aux scripts d'automatisation.</p>
+                    </article>
+
+                    <article class="luxury-card timeline-entry">
+                        <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 14px;">
+                            <div style="width: 72px; height: 72px; min-width: 72px; flex-shrink: 0; background: #FFFFFF; border: 1.5px solid rgba(197, 160, 89, 0.4); border-radius: 14px; padding: 5px; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 14px rgba(0,0,0,0.06);" title="Écusson officiel École Internationale The Stars">
+                                <img src="assets/logo-the-stars.svg" alt="Écusson École Internationale The Stars" style="max-width: 100%; max-height: 100%; object-fit: contain;">
+                            </div>
+                            <div style="flex: 1;">
+                                <span class="timeline-date-label">2022 – 2023</span>
+                                <h4 class="card-title-lg" style="margin-top: 4px; margin-bottom: 3px;">Baccalauréat Scientifique (Série C)</h4>
+                                <p class="timeline-place-label" style="margin: 0;">École Internationale The Stars · Pointe-Noire (Congo)</p>
+                            </div>
+                        </div>
+                        <p>Formation scientifique et mathématique axée sur le raisonnement logique, la résolution de problèmes et le développement de l'esprit d'analyse.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             ENTREPRISE / EXPÉRIENCES PROFESSIONNELLES
+             ================================================================== -->
+        <section id="entreprise">
+            <div class="wrap">
+                <div class="section-eyebrow">Entreprise</div>
+                <h2 class="section-heading">Expériences professionnelles</h2>
+                <p class="section-subtext">Immersion en milieu professionnel et missions techniques réalisées en entreprise.</p>
+
+                <!-- Présentation officielle de l'entreprise -->
+                <div class="entity-info-card" style="margin-bottom: 32px;">
+                    <!-- Badge de statut & durée en haut à gauche (au-dessus du logo) -->
+                    <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 16px;">
+                        <span class="preview-badge-tech" style="font-size: 0.8rem; padding: 4px 12px;">STAGE</span>
+                        <span class="timeline-date-label" style="margin: 0; padding: 4px 12px; font-size: 0.8rem;">FÉVRIER – AVRIL 2026</span>
+                    </div>
+
+                    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px;">
+                        <div style="display: flex; align-items: center; gap: 16px; flex: 1 1 280px; min-width: 0;">
+                            <div class="entity-crest" title="Logo officiel ABC Sécurité" style="width: 80px; height: 56px;">
+                                <img src="assets/logo-abc-securite.jpg" alt="Logo ABC Sécurité" loading="lazy">
+                            </div>
+                            <div class="entity-meta-text">
+                                <h3 style="font-size: 1.6rem; margin-bottom: 4px;">ABC Sécurité</h3>
+                                <p style="font-size: 1.02rem; font-weight: 700; color: var(--gold-deep); margin: 0;">
+                                    Poste occupé : Technicienne en systèmes de vidéosurveillance
+                                </p>
+                            </div>
+                        </div>
+
+                        <a href="assets/Rapport_de_Stage_Ketcha_MBASSANI.pdf" download="Rapport_de_Stage_Ketcha_MBASSANI.pdf" class="btn-luxury-gold" style="align-self: center; flex-shrink: 0; white-space: nowrap;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                            <span>Consulter le Rapport de Stage</span>
+                        </a>
+                    </div>
+
+                    <p style="font-size: 0.96rem; color: var(--text-secondary); line-height: 1.65; margin: 18px 0 20px; max-width: 880px;">
+                        Société spécialisée dans l'ingénierie et l'installation de dispositifs de sécurité pour les professionnels et collectivités : vidéosurveillance IP, alarmes anti-intrusion et contrôle d'accès réseau.
+                    </p>
+
+                    <div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 18px; border-top: 1px solid var(--border-subtle);">
+                        <span class="preview-status-pill" style="font-size: 0.82rem; padding: 6px 14px;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display: inline; vertical-align: -2px; margin-right: 5px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            <span>Adresse : ZI Terres du Canada, Rue Saint-Exupéry, 89470 Monéteau</span>
+                        </span>
+                        <span class="preview-status-pill" style="font-size: 0.82rem; padding: 6px 14px;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display: inline; vertical-align: -2px; margin-right: 5px;"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect></svg>
+                            <span>Activité : Sécurité Électronique &amp; Vidéosurveillance IP</span>
+                        </span>
+                        <a href="https://www.abc-securite89.fr/" target="_blank" rel="noopener noreferrer" class="preview-status-pill" style="font-size: 0.82rem; padding: 6px 14px; text-decoration: none;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display: inline; vertical-align: -2px; margin-right: 5px;"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                            <span>www.abc-securite89.fr</span>
+                        </a>
+                        <a href="tel:0386407000" class="preview-status-pill" style="font-size: 0.82rem; padding: 6px 14px; text-decoration: none;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display: inline; vertical-align: -2px; margin-right: 5px;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            <span>03 86 40 70 00</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Grille équilibrée des 3 missions techniques -->
+                <div class="grid-3-cols">
+                    <article class="luxury-card">
+                        <span class="timeline-date-label">MISSION 01</span>
+                        <h4 class="card-title-lg" style="margin-top: 8px;">Paramétrage réseau et configuration des équipements IP</h4>
+                        <p style="font-size: 0.94rem; line-height: 1.65; margin-top: 12px;">J’ai configuré des caméras IP et des enregistreurs NVR Dahua, réalisé l’adressage IP et effectué des tests de bon fonctionnement du système.</p>
+                    </article>
+
+                    <article class="luxury-card">
+                        <span class="timeline-date-label">MISSION 02</span>
+                        <h4 class="card-title-lg" style="margin-top: 8px;">Dimensionnement des infrastructures et bilan énergétique</h4>
+                        <p style="font-size: 0.94rem; line-height: 1.65; margin-top: 12px;">J’ai réalisé des fiches de calcul internes portant sur les débits réseau, les capacités de stockage (8 MP/4K, H.265, 20 FPS) et les besoins électriques des installations.</p>
+                    </article>
+
+                    <article class="luxury-card">
+                        <span class="timeline-date-label">MISSION 03</span>
+                        <h4 class="card-title-lg" style="margin-top: 8px;">Audit de sécurité et analyse des risques informatiques</h4>
+                        <p style="font-size: 0.94rem; line-height: 1.65; margin-top: 12px;">J’ai évalué les vulnérabilités d’une architecture vidéo IP, formulé des préconisations de sécurisation et renseigné des fiches techniques et des dossiers d’autorisation.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             COMPÉTENCES
+             ================================================================== -->
+        <section id="competences" class="section-champagne">
+            <div class="wrap">
+                <div class="section-eyebrow">Savoir-faire</div>
+                <h2 class="section-heading">Compétences</h2>
+                <p class="section-subtext">Compétences techniques et méthodologiques acquises au cours de ma formation, consolidées en stage et illustrées par des projets pratiques.</p>
+
+                <div class="grid-2-cols">
+                    <article class="luxury-card">
+                        <div class="card-icon-header card-icon-badge card-icon-image">
+                            <img src="assets/competence-reseaux.jpg" alt="Réseaux &amp; Administration systèmes" loading="lazy">
+                        </div>
+                        <h3 class="card-title-lg">Réseaux &amp; Administration systèmes</h3>
+                        <p>Gestion et configuration des réseaux et systèmes :</p>
+                        <ul class="tech-pill-group">
+                            <li>Configuration réseau &amp; Adressage IP</li>
+                            <li>VLAN &amp; Trunk</li>
+                            <li>Routage : RIP, OSPF, HSRP</li>
+                            <li>Services DHCP &amp; DNS</li>
+                            <li>Administration Windows / Linux</li>
+                            <li>Active Directory</li>
+                            <li>Bash / CMD / PowerShell</li>
+                            <li>Droits &amp; Permissions (ACL)</li>
+                        </ul>
+                    </article>
+
+                    <article class="luxury-card">
+                        <div class="card-icon-header card-icon-badge card-icon-image">
+                            <img src="assets/competence-cybersecurite.jpg" alt="Cybersécurité" loading="lazy">
+                        </div>
+                        <h3 class="card-title-lg">Cybersécurité</h3>
+                        <p>Sécurisation des équipements et des accès :</p>
+                        <ul class="tech-pill-group">
+                            <li>Configuration de pare-feu / Filtrage réseau</li>
+                            <li>Sécurisation des serveurs Linux</li>
+                            <li>Audit de vulnérabilités</li>
+                            <li>Transfert sécurisé de fichiers (FTPS)</li>
+                            <li>Tests de résilience</li>
+                            <li>RGPD</li>
+                        </ul>
+                    </article>
+
+                    <article class="luxury-card">
+                        <div class="card-icon-header card-icon-badge card-icon-image">
+                            <img src="assets/competence-developpement.jpg" alt="Développement &amp; Automatisation" loading="lazy">
+                        </div>
+                        <h3 class="card-title-lg">Développement &amp; Automatisation</h3>
+                        <p>Programmation, scripting et gestion des bases de données :</p>
+                        <ul class="tech-pill-group">
+                            <li>PHP</li>
+                            <li>HTML / CSS</li>
+                            <li>Python</li>
+                            <li>JavaScript</li>
+                            <li>MySQL / SQL</li>
+                        </ul>
+                    </article>
+
+                    <article class="luxury-card">
+                        <div class="card-icon-header card-icon-badge card-icon-image">
+                            <img src="assets/competence-outils.jpg" alt="Outils &amp; Logiciels" loading="lazy">
+                        </div>
+                        <h3 class="card-title-lg">Outils &amp; Logiciels</h3>
+                        <p>Utilisation des outils numériques et professionnels :</p>
+                        <ul class="tech-pill-group">
+                            <li>Microsoft Office / Microsoft 365</li>
+                            <li>Google Workspace</li>
+                            <li>Visual Studio Code</li>
+                            <li>Cisco Packet Tracer</li>
+                            <li>Oracle VirtualBox</li>
+                            <li>GitHub</li>
+                            <li>VMware Workstation Pro</li>
+                            <li>GLPI (Ticketing &amp; gestion de parc)</li>
+                            <li>WampServer</li>
+                            <li>PuTTY</li>
+                            <li>VeraCrypt</li>
+                            <li>Apache</li>
+                            <li>pfSense</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             PROJETS (SÉPARÉS EN 3 PARTIES BIEN DISTINCTES)
+             ================================================================== -->
+        <section id="projets">
+            <div class="wrap">
+                <div class="section-eyebrow">Réalisations</div>
+                <h2 class="section-heading">Mes Projets</h2>
+                <p class="section-subtext">Mes réalisations sont regroupées en trois catégories : les projets menés en entreprise, les projets scolaires et les projets personnels.</p>
+
+                <!-- PARTIE 1 : PROJETS EN ENTREPRISE -->
+                <div class="project-category-section">
+                    <div class="category-banner-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                        <h3>Projets en Entreprise</h3>
+                        <span class="category-badge-count">ABC Sécurité</span>
+                    </div>
+
+                    <!-- PROJET 1 (PROJET PHARE) : MISE EN SERVICE DAHUA -->
+                    <article class="flagship-project-card">
+                        <div class="flagship-header">
+                            <div>
+                                <span class="flagship-pill-tag">PROJET 1 · INFRASTRUCTURE VIDÉOSURVEILLANCE IP DAHUA</span>
+                                <h4>Mise en service d'un système de vidéosurveillance Dahua</h4>
+                                <p>Câblage physique, plan d'adressage IP statique, intégration réseau et supervision locale sur NVR Dahua chez ABC Sécurité.</p>
+                            </div>
+                            <span class="flagship-pill-tag">Fév. – Avr. 2026</span>
+                        </div>
+
+                        <div class="flagship-body">
+                            <!-- FIGURE 1 : SCHÉMA D'INTERCONNEXION PHYSIQUE DAHUA (VECTORIEL HD & COMPACT) -->
+                            <figure class="diagram-container">
+                                <svg viewBox="0 0 960 380" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" style="display: block; font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;">
+                                    <defs>
+                                        <filter id="card-shadow" x="-8%" y="-10%" width="120%" height="130%">
+                                            <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#000000" flood-opacity="0.06"/>
+                                        </filter>
+                                        <filter id="cable-shadow" x="-10%" y="-20%" width="120%" height="150%">
+                                            <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.08"/>
+                                        </filter>
+                                        <linearGradient id="nvr-grad" x1="0" y1="0" x2="0" y2="1">
+                                            <stop offset="0%" stop-color="#334155"/>
+                                            <stop offset="100%" stop-color="#0F172A"/>
+                                        </linearGradient>
+                                        <linearGradient id="screen-grad" x1="0" y1="0" x2="1" y2="1">
+                                            <stop offset="0%" stop-color="#1E293B"/>
+                                            <stop offset="100%" stop-color="#0F172A"/>
+                                        </linearGradient>
+                                    </defs>
+
+                                    <!-- Fond épuré -->
+                                    <rect x="0" y="0" width="960" height="380" rx="14" fill="#FFFFFF"/>
+                                    <rect x="0" y="0" width="960" height="380" rx="14" fill="none" stroke="#E2E8F0" stroke-width="1.2"/>
+
+                                    <!-- ================= CABLAGE & LIGNES ================= -->
+                                    <!-- 1. CABLE ETHERNET RJ45 (PoE) : Camera -> NVR -->
+                                    <g filter="url(#cable-shadow)">
+                                        <line x1="235" y1="105" x2="385" y2="105" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
+                                        <line class="network-flow" x1="235" y1="105" x2="385" y2="105" stroke="#93C5FD" stroke-width="2" stroke-linecap="round"/>
+                                        <rect x="252" y="91" width="116" height="26" rx="13" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.2"/>
+                                        <text x="310" y="108" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1D4ED8">Câble RJ45 (PoE)</text>
+                                    </g>
+
+                                    <!-- 2. CABLE HDMI : NVR -> Moniteur -->
+                                    <g filter="url(#cable-shadow)">
+                                        <path d="M 450 165 L 450 200 L 310 200 L 310 230" fill="none" stroke="#DC2626" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path class="network-flow" d="M 450 165 L 450 200 L 310 200 L 310 230" fill="none" stroke="#FCA5A5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <rect x="330" y="187" width="105" height="26" rx="13" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.2"/>
+                                        <text x="382" y="204" text-anchor="middle" font-size="10.5" font-weight="700" fill="#B91C1C">Câble HDMI 4K</text>
+                                    </g>
+
+                                    <!-- 3. CABLE USB : NVR -> Souris -->
+                                    <g filter="url(#cable-shadow)">
+                                        <path d="M 570 165 L 570 200 L 650 200 L 650 230" fill="none" stroke="#7C3AED" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path class="network-flow-reverse" d="M 570 165 L 570 200 L 650 200 L 650 230" fill="none" stroke="#DDD6FE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <rect x="560" y="187" width="100" height="26" rx="13" fill="#FAF5FF" stroke="#8B5CF6" stroke-width="1.2"/>
+                                        <text x="610" y="204" text-anchor="middle" font-size="10.5" font-weight="700" fill="#6D28D9">Câble USB</text>
+                                    </g>
+
+                                    <!-- 4. ALIMENTATION 12V DC : Prise -> NVR -->
+                                    <g filter="url(#cable-shadow)">
+                                        <line class="network-flow-power" x1="725" y1="105" x2="645" y2="105" stroke="#D97706" stroke-width="3" stroke-linecap="round"/>
+                                        <rect x="660" y="92" width="55" height="24" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.2"/>
+                                        <text x="687" y="108" text-anchor="middle" font-size="10" font-weight="700" fill="#92400E">12V DC</text>
+                                    </g>
+
+                                    <!-- 5. ALIMENTATION SECTEUR 230V : Prise -> Moniteur -->
+                                    <g filter="url(#cable-shadow)">
+                                        <path class="network-flow-power" d="M 850 167 L 850 200 L 935 200 L 935 376 L 310 376 L 310 365" fill="none" stroke="#D97706" stroke-width="2.5" stroke-linejoin="round"/>
+                                        <rect x="595" y="337" width="135" height="24" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.2"/>
+                                        <text x="662" y="353" text-anchor="middle" font-size="10" font-weight="700" fill="#92400E">Alimentation 230V</text>
+                                    </g>
+
+                                    <!-- ================= CARTES DES ÉQUIPEMENTS ================= -->
+                                    <!-- 1. CAMÉRA IP DAHUA -->
+                                    <g filter="url(#card-shadow)">
+                                        <rect x="45" y="42" width="190" height="125" rx="14" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.8"/>
+                                        <g transform="translate(95, 56)">
+                                            <rect x="70" y="14" width="8" height="24" rx="2" fill="#94A3B8"/>
+                                            <rect x="62" y="22" width="10" height="8" rx="1" fill="#CBD5E1"/>
+                                            <path d="M 12 10 L 62 16 L 62 36 L 12 42 Z" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.2"/>
+                                            <path d="M 6 8 L 56 12 L 56 16 L 6 12 Z" fill="#E2E8F0"/>
+                                            <ellipse cx="12" cy="26" rx="4" ry="15" fill="#0F172A" stroke="#475569" stroke-width="1"/>
+                                            <circle cx="12" cy="26" r="3.5" fill="#1E293B"/>
+                                            <circle cx="11" cy="25" r="1.2" fill="#38BDF8"/>
+                                            <circle class="svg-led-blink" cx="54" cy="24" r="2.2" fill="#22C55E"/>
+                                        </g>
+                                        <text x="140" y="127" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F172A">Caméra IP Dahua</text>
+                                        <text x="140" y="145" text-anchor="middle" font-size="10.5" font-weight="600" fill="#059669">PoE · 192.168.1.108</text>
+                                    </g>
+
+                                    <!-- 2. ENREGISTREUR NVR DAHUA -->
+                                    <g filter="url(#card-shadow)">
+                                        <rect x="385" y="42" width="260" height="125" rx="14" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.8"/>
+                                        <g transform="translate(405, 54)">
+                                            <rect x="0" y="0" width="220" height="48" rx="6" fill="url(#nvr-grad)" stroke="#1E293B" stroke-width="1.5"/>
+                                            <line x1="0" y1="36" x2="220" y2="36" stroke="#475569" stroke-width="0.8"/>
+                                            <text x="16" y="22" font-size="9" font-weight="800" fill="#E2E8F0" letter-spacing="0.5">dahua</text>
+                                            <line x1="60" y1="14" x2="60" y2="28" stroke="#334155" stroke-width="1.5"/>
+                                            <line x1="65" y1="14" x2="65" y2="28" stroke="#334155" stroke-width="1.5"/>
+                                            <line x1="70" y1="14" x2="70" y2="28" stroke="#334155" stroke-width="1.5"/>
+                                            <circle class="svg-led-blink" cx="160" cy="20" r="2.5" fill="#38BDF8"/>
+                                            <circle class="svg-led-blink-alt" cx="172" cy="20" r="2.5" fill="#22C55E"/>
+                                            <circle class="svg-led-blink" cx="184" cy="20" r="2.5" fill="#F59E0B"/>
+                                            <rect x="16" y="38" width="14" height="6" fill="#2563EB" rx="1"/>
+                                            <rect x="36" y="38" width="10" height="6" fill="#DC2626" rx="1"/>
+                                            <rect x="52" y="38" width="8" height="6" fill="#7C3AED" rx="1"/>
+                                            <circle cx="198" cy="41" r="3" fill="#D97706"/>
+                                        </g>
+                                        <text x="515" y="127" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F172A">Enregistreur NVR Dahua</text>
+                                        <text x="515" y="145" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1D4ED8">Passerelle : 192.168.1.1 · 8 To SATA</text>
+                                    </g>
+
+                                    <!-- 3. PRISES SECTEUR 230V -->
+                                    <g filter="url(#card-shadow)">
+                                        <rect x="725" y="42" width="190" height="125" rx="14" fill="#FFFFFF" stroke="#FED7AA" stroke-width="1.8"/>
+                                        <g transform="translate(770, 54)">
+                                            <rect x="0" y="0" width="100" height="48" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+                                            <circle cx="28" cy="24" r="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+                                            <circle cx="24" cy="24" r="2" fill="#0F172A"/>
+                                            <circle cx="32" cy="24" r="2" fill="#0F172A"/>
+                                            <rect x="27" y="11" width="2" height="4" fill="#D4AF37"/>
+                                            <circle cx="72" cy="24" r="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+                                            <circle cx="68" cy="24" r="2" fill="#0F172A"/>
+                                            <circle cx="76" cy="24" r="2" fill="#0F172A"/>
+                                            <rect x="71" y="11" width="2" height="4" fill="#D4AF37"/>
+                                        </g>
+                                        <text x="820" y="127" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F172A">Prises Secteur 230V</text>
+                                        <text x="820" y="145" text-anchor="middle" font-size="10.5" font-weight="500" fill="#64748B">Blocs d'alimentation NVR &amp; Écran</text>
+                                    </g>
+
+                                    <!-- 4. MONITEUR DE CONTRÔLE (HDMI) -->
+                                    <g filter="url(#card-shadow)">
+                                        <rect x="210" y="230" width="200" height="135" rx="14" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.8"/>
+                                        <g transform="translate(235, 242)">
+                                            <rect x="0" y="0" width="150" height="66" rx="4" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+                                            <rect x="4" y="4" width="142" height="58" rx="2" fill="url(#screen-grad)"/>
+                                            <rect x="6" y="6" width="68" height="26" fill="#1E3A5F" opacity="0.85"/>
+                                            <text x="10" y="14" font-size="5" fill="#38BDF8" font-family="monospace">CAM 01 · 4K</text>
+                                            <rect x="76" y="6" width="68" height="26" fill="#1E293B" opacity="0.85"/>
+                                            <text x="80" y="14" font-size="5" fill="#94A3B8" font-family="monospace">CAM 02</text>
+                                            <rect x="6" y="34" width="68" height="26" fill="#134E4A" opacity="0.85"/>
+                                            <text x="10" y="42" font-size="5" fill="#34D399" font-family="monospace">CAM 03</text>
+                                            <rect x="76" y="34" width="68" height="26" fill="#1E293B" opacity="0.85"/>
+                                            <text x="80" y="42" font-size="5" fill="#94A3B8" font-family="monospace">CAM 04</text>
+                                            <rect x="70" y="66" width="10" height="8" fill="#64748B"/>
+                                            <rect x="55" y="73" width="40" height="3" rx="1.5" fill="#475569"/>
+                                        </g>
+                                        <text x="310" y="335" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">Moniteur de Contrôle</text>
+                                        <text x="310" y="351" text-anchor="middle" font-size="10" font-weight="500" fill="#64748B">Affichage direct temps réel (HDMI)</text>
+                                    </g>
+
+                                    <!-- 5. SOURIS FILAIRE USB -->
+                                    <g filter="url(#card-shadow)">
+                                        <rect x="550" y="230" width="200" height="135" rx="14" fill="#FFFFFF" stroke="#E9D5FF" stroke-width="1.8"/>
+                                        <g transform="translate(625, 242)">
+                                            <path d="M 25 0 Q 25 8 25 12" fill="none" stroke="#64748B" stroke-width="2"/>
+                                            <path d="M 12 18 C 12 10 38 10 38 18 L 40 46 C 40 58 10 58 10 46 Z" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+                                            <line x1="25" y1="12" x2="25" y2="30" stroke="#0F172A" stroke-width="1.2"/>
+                                            <rect x="23" y="18" width="4" height="9" rx="2" fill="#D4AF37"/>
+                                        </g>
+                                        <text x="650" y="335" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">Souris Filaire USB</text>
+                                        <text x="650" y="351" text-anchor="middle" font-size="10" font-weight="600" fill="#7C3AED">Alimentée par bus USB (NVR)</text>
+                                    </g>
+                                </svg>
+                                <figcaption>Figure 1 : Schéma d'interconnexion du système de vidéosurveillance Dahua</figcaption>
+                            </figure>
+
+                            <div class="project-actions-footer">
+                                <a href="assets/Documentation_Technique_Dahua.pdf" download="Documentation_Technique_Dahua.pdf" class="btn-luxury-gold">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                                    <span>Documentation Technique de la Mission</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- GRILLE DES PROJETS 2 & 3 EN ENTREPRISE -->
+                    <div class="grid-2-cols" style="margin-top: 26px;">
+                        <!-- PROJET 2 : ÉTUDE TECHNIQUE & DIMENSIONNEMENT -->
+                        <article class="luxury-card" style="display: flex; flex-direction: column;">
+                            <span class="preview-badge-tech" style="display: block; margin-bottom: 8px;">PROJET 2 · DIMENSIONNEMENT &amp; INGÉNIERIE RÉSEAU</span>
+                            <h4 class="card-title-lg">Étude technique d'une installation de vidéosurveillance</h4>
+                            <p style="margin-bottom: 24px;">Réalisation d’une étude de dimensionnement sous Excel à partir des caractéristiques techniques des équipements, avec calculs de puissance électrique et estimation du stockage vidéo.</p>
+
+                            <div style="margin-top: auto;">
+                                <a href="assets/Fiche_Dimensionnement_Videosurveillance.pdf" download="Fiche_Dimensionnement_Videosurveillance.pdf" class="btn-luxury-gold" style="font-size: 0.88rem; padding: 10px 20px;">
+                                    <span>Fiche de dimensionnement technique →</span>
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- PROJET 3 : AUDIT DE SÉCURITÉ & VULNÉRABILITÉS -->
+                        <article class="luxury-card" style="display: flex; flex-direction: column;">
+                            <span class="preview-badge-tech" style="display: block; margin-bottom: 8px;">PROJET 3 · SÉCURITÉ &amp; CONFORMITÉ INFORMATIQUE</span>
+                            <h4 class="card-title-lg">Analyse des vulnérabilités et recommandations de sécurité</h4>
+                            <p style="margin-bottom: 24px;">Élaboration sous Excel d’une grille d’analyse des risques d’une infrastructure de vidéosurveillance IP et des recommandations de sécurisation associées.</p>
+
+                            <div style="margin-top: auto;">
+                                <a href="assets/Rapport_Audit_Securite_Vulnerabilites.pdf" download="Rapport_Audit_Securite_Vulnerabilites.pdf" class="btn-luxury-gold" style="font-size: 0.88rem; padding: 10px 20px;">
+                                    <span>Rapport d'audit &amp; recommandations →</span>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- PARTIE 2 : PROJETS SCOLAIRES -->
+                <div class="project-category-section">
+                    <div class="category-banner-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                        <h3>Projets Scolaires</h3>
+                        <span class="category-badge-count">BTS SIO</span>
+                    </div>
+
+                    <div style="max-width: 600px;">
+                        <!-- SafeWalk Linux -->
+                        <article class="luxury-card" style="display: flex; flex-direction: column;">
+                            <span class="preview-badge-tech" style="display: block; margin-bottom: 8px;">PROJET ACADÉMIQUE · ECOR ÉDUCATION</span>
+                            <h4 class="card-title-lg">SafeWalk : Infrastructure Linux Sécurisée</h4>
+                            <p style="margin-bottom: 20px;">Déploiement et sécurisation d’une machine virtuelle Ubuntu Server intégrant Apache (SSL/TLS), FTPS, DNS et pare-feu UFW, avec tests réseau/sécurité et travail collaboratif sur GitHub.</p>
+                            <div style="margin-top: auto;">
+                                <a href="assets/Documentation_Technique_SafeWalk.pdf" download="Documentation_Technique_SafeWalk.pdf" class="btn-luxury-gold" style="font-size: 0.88rem; padding: 10px 20px;">
+                                    <span>Documentation technique SafeWalk →</span>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- PARTIE 3 : PROJETS PERSONNELS -->
+                <div class="project-category-section">
+                    <div class="category-banner-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
+                        <h3>Projets Personnels</h3>
+                        <span class="category-badge-count">Auto-formation</span>
+                    </div>
+
+                    <div style="max-width: 600px;">
+                        <!-- K-QUIZ -->
+                        <article class="luxury-card" style="display: flex; flex-direction: column;">
+                            <div class="kquiz-banner-wrap">
+                                <img src="assets/kquiz-banner.png" alt="Interface du projet K-QUIZ" class="kquiz-banner-img">
+                            </div>
+                            <span class="preview-badge-tech" style="display: block; margin-bottom: 8px;">DÉVELOPPEMENT WEB APPLICATIF</span>
+                            <h4 class="card-title-lg">K-QUIZ : Site Web interactif</h4>
+                            <p style="margin-bottom: 20px;">Site web de quiz interactif bilingue (FR/EN) et responsive, développé en HTML5, CSS3, JavaScript, JSON et PHP/MySQL avec chronomètre, combos et classement Top 100.</p>
+                            <div style="margin-top: auto; display: flex; gap: 10px; flex-wrap: wrap;">
+                                <!-- Lien vers le Quiz en ligne -->
+                                <a href="https://votre-lien-du-quiz.fr" target="_blank" rel="noopener noreferrer" class="btn-luxury-gold" style="font-size: 0.85rem; padding: 9px 16px;">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                    <span>Accéder au Quiz en ligne</span>
+                                </a>
+                                <!-- Téléchargement de la documentation K-QUIZ -->
+                                <a href="assets/Documentation_Technique_KQUIZ.pdf" download="Documentation_Technique_KQUIZ.pdf" class="btn-luxury-white" style="font-size: 0.85rem; padding: 9px 16px;">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                                    <span>Documentation technique →</span>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             DOCUMENTS (TABLEAU DE SYNTHÈSE & FICHES E6)
+             ================================================================== -->
+        <section id="documents" class="section-champagne">
+            <div class="wrap">
+                <div class="section-eyebrow">Épreuves E5 &amp; E6 · BTS SIO SISR</div>
+                <h2 class="section-heading">Documents</h2>
+                <p class="section-subtext">Retrouvez mon tableau de synthèse des compétences ainsi que les fiches descriptives de mes deux projets.</p>
+
+                <div class="grid-2-cols" style="margin-top: 32px;">
+                    <!-- 1. TABLEAU DE SYNTHÈSE -->
+                    <article class="luxury-card" style="display: flex; flex-direction: column;">
+                        <span class="preview-badge-tech" style="display: block; margin-bottom: 8px;">RÉFÉRENTIEL OFFICIEL · COMPÉTENCES</span>
+                        <h3 class="card-title-lg">Tableau de synthèse</h3>
+                        <p style="margin-bottom: 20px;">
+                            Document récapitulant les compétences du référentiel BTS SIO SISR mobilisées durant mes deux années de formation, à travers mes réalisations en entreprise et en centre de formation.
+                        </p>
+
+                        <div style="margin-top: auto; padding-top: 18px; border-top: 1px solid var(--border-subtle);">
+                            <a href="assets/Tableau_de_Synthese_Ketcha_MBASSANI.pdf" download="Tableau_de_Synthese_Ketcha_MBASSANI.pdf" class="btn-luxury-gold" style="font-size: 0.88rem; padding: 10px 20px;">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                                <span>Consulter le Tableau de Synthèse</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 2. FICHES DESCRIPTIVES E6 -->
+                    <article class="luxury-card" style="display: flex; flex-direction: column;">
+                        <span class="preview-badge-tech" style="display: block; margin-bottom: 8px;">ÉPREUVE E6 · DOSSIERS PROJETS</span>
+                        <h3 class="card-title-lg">Fiches descriptives E6</h3>
+                        <p style="margin-bottom: 20px;">
+                            Ces fiches présentent le contexte de chaque projet, les objectifs visés, les démarches suivies et les compétences techniques développées.
+                        </p>
+
+                        <div style="margin-top: auto; padding-top: 18px; border-top: 1px solid var(--border-subtle); display: flex; flex-direction: column; gap: 10px;">
+                            <a href="assets/Fiche_Descriptive_Projet_1.pdf" download="Fiche_Descriptive_Projet_1.pdf" class="btn-luxury-gold" style="font-size: 0.86rem; padding: 10px 18px; justify-content: flex-start;">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+                                <span>Consulter la Fiche E6 · Projet 1</span>
+                            </a>
+                            <a href="assets/Fiche_Descriptive_Projet_2.pdf" download="Fiche_Descriptive_Projet_2.pdf" class="btn-luxury-gold" style="font-size: 0.86rem; padding: 10px 18px; justify-content: flex-start;">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+                                <span>Consulter la Fiche E6 · Projet 2</span>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             VEILLE
+             ================================================================== -->
+        <section id="veille">
+            <div class="wrap">
+                <div class="section-eyebrow">Cybersécurité</div>
+                <h2 class="section-heading">Veille Technologique &amp; Juridique</h2>
+                <p class="section-subtext">Voici les principaux sujets que j’ai suivis dans le cadre de ma veille.</p>
+
+                <div class="watch-card-grid">
+                    <!-- VEILLE TECHNOLOGIQUE -->
+                    <article class="watch-card">
+                        <span class="watch-card-badge">VEILLE TECHNOLOGIQUE</span>
+                        <h3 class="card-title-lg">Agents IA et nouveaux risques de cybersécurité</h3>
+                        <ul class="watch-list">
+                            <li>Automatisation des cyberattaques</li>
+                            <li>Phishing et deepfakes</li>
+                            <li>Utilisation de l’IA dans les attaques par ransomware</li>
+                            <li>Vol de données et compromission d’identifiants</li>
+                        </ul>
+                    </article>
+
+                    <!-- VEILLE JURIDIQUE -->
+                    <article class="watch-card">
+                        <span class="watch-card-badge">VEILLE JURIDIQUE</span>
+                        <h3 class="card-title-lg">Encadrement de l’IA et des données</h3>
+                        <ul class="watch-list">
+                            <li><strong>AI Act :</strong> encadrement du développement et de l’utilisation de l’IA.</li>
+                            <li><strong>RGPD :</strong> protection des données personnelles.</li>
+                            <li><strong>NIS2 :</strong> renforcement des exigences de cybersécurité.</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <!-- SOURCES & MÉTHODE DE VEILLE (2 PETITES CASES HORIZONTALES) -->
+                <div class="watch-card-grid" style="margin-top: 20px;">
+                    <article class="watch-card">
+                        <span class="watch-card-badge">SOURCES</span>
+                        <h3 class="card-title-lg">Organismes &amp; sites de référence</h3>
+                        <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 14px;">
+                            <a href="https://cyber.gouv.fr/" target="_blank" rel="noopener noreferrer" class="preview-status-pill" style="font-size: 0.84rem; padding: 7px 15px; text-decoration: none;" title="Consulter l'Agence nationale de la sécurité des systèmes d'information (ANSSI)">
+                                <span>ANSSI</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.75;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                            </a>
+                            <a href="https://www.cert.ssi.gouv.fr/" target="_blank" rel="noopener noreferrer" class="preview-status-pill" style="font-size: 0.84rem; padding: 7px 15px; text-decoration: none;" title="Consulter les alertes et avis du CERT-FR">
+                                <span>CERT-FR</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.75;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                            </a>
+                            <a href="https://www.cnil.fr/" target="_blank" rel="noopener noreferrer" class="preview-status-pill" style="font-size: 0.84rem; padding: 7px 15px; text-decoration: none;" title="Consulter la Commission Nationale de l'Informatique et des Libertés (CNIL)">
+                                <span>CNIL</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.75;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                            </a>
+                            <a href="https://www.enisa.europa.eu/" target="_blank" rel="noopener noreferrer" class="preview-status-pill" style="font-size: 0.84rem; padding: 7px 15px; text-decoration: none;" title="Consulter l'Agence de l'Union européenne pour la cybersécurité (ENISA)">
+                                <span>ENISA</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.75;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                            </a>
+                            <a href="https://www.lemagit.fr/" target="_blank" rel="noopener noreferrer" class="preview-status-pill" style="font-size: 0.84rem; padding: 7px 15px; text-decoration: none;" title="Consulter les dossiers cybersécurité de LeMagIT">
+                                <span>LeMagIT</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.75;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                            </a>
+                            <a href="https://eur-lex.europa.eu/homepage.html?locale=fr" target="_blank" rel="noopener noreferrer" class="preview-status-pill" style="font-size: 0.84rem; padding: 7px 15px; text-decoration: none;" title="Consulter le portail du droit européen EUR-Lex (version française)">
+                                <span>EUR-Lex</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.75;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="watch-card">
+                        <span class="watch-card-badge">MÉTHODE &amp; OUTILS</span>
+                        <h3 class="card-title-lg">Organisation de la veille</h3>
+                        <ul class="watch-list">
+                            <li><strong>Alertes :</strong> Google Alerts et newsletters spécialisées.</li>
+                            <li><strong>Centralisation :</strong> flux RSS (Feedly) et favoris.</li>
+                            <li><strong>Synthèse :</strong> tri des articles et prise de notes.</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================================================================
+             CONTACT
+             ================================================================== -->
+        <section id="contact">
+            <div class="wrap">
+                <div class="section-eyebrow">Me Contacter</div>
+                <h2 class="section-heading">Contact</h2>
+                <p class="section-subtext">Je suis actuellement à la recherche d'une alternance de 12 mois. Je suis ouverte aux opportunités dans les domaines des systèmes, des réseaux et de la cybersécurité.</p>
+
+                <div class="contact-channels-card">
+                    <div class="contact-card-header">
+                        <h3>Mes coordonnées</h3>
+                        <p>Disponible pour des échanges techniques, des opportunités professionnelles et des retours sur mes réalisations.</p>
+                    </div>
+
+                    <div class="contact-channels-list">
+                        <a href="mailto:mbassaniketcha@gmail.com" class="channel-item">
+                            <div class="channel-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            </div>
+                            <div class="channel-info">
+                                <h5>E-MAIL</h5>
+                                <span>mbassaniketcha@gmail.com</span>
+                            </div>
+                            <svg class="channel-arrow" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                        </a>
+
+                        <a href="https://linkedin.com/in/ketcha-mbassani" target="_blank" rel="noopener noreferrer" class="channel-item">
+                            <div class="channel-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            </div>
+                            <div class="channel-info">
+                                <h5>LINKEDIN</h5>
+                                <span>linkedin.com/in/ketcha-mbassani</span>
+                            </div>
+                            <svg class="channel-arrow" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                        </a>
+
+                        <a href="https://github.com/mbassaniketcha-art" target="_blank" rel="noopener noreferrer" class="channel-item">
+                            <div class="channel-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            </div>
+                            <div class="channel-info">
+                                <h5>GITHUB</h5>
+                                <span>github.com/mbassaniketcha-art</span>
+                            </div>
+                            <svg class="channel-arrow" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ======================================================================
+         FOOTER PROFESSIONNEL
+         ====================================================================== -->
+    <footer>
+        <div class="wrap footer-content">
+            <p>
+                &copy; <span id="current-year">2026</span> <strong>Ketcha MBASSANI</strong> · BTS SIO SISR · <strong>H3 Hitema Paris</strong> · Tous droits réservés
+            </p>
+            <p class="footer-motto-text">
+                Créer • Concevoir • Sécuriser
+            </p>
+        </div>
+    </footer>
+
+    <!-- Guide lumineux : Fée dorée minimaliste (suit le scroll & retour en haut) -->
+    <div id="fairy-sparkles-layer" aria-hidden="true"></div>
+    <button type="button" id="golden-fairy-guide" class="golden-fairy-guide" aria-label="Retour en haut de la page" title="Retour en haut">
+        <span class="fairy-tooltip" id="fairy-tooltip">Retour en haut ↑</span>
+        <span class="fairy-float-wrap">
+            <svg class="fairy-svg" viewBox="0 0 64 64" width="68" height="68" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <defs>
+                    <radialGradient id="fairy-aura" cx="50%" cy="50%" r="50%">
+                        <stop offset="0%" stop-color="#FEF08A" stop-opacity="0.65"/>
+                        <stop offset="55%" stop-color="#D4AF37" stop-opacity="0.18"/>
+                        <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+                    </radialGradient>
+                    <linearGradient id="fairy-gold" x1="15%" y1="10%" x2="85%" y2="90%">
+                        <stop offset="0%" stop-color="#FDE68A"/>
+                        <stop offset="45%" stop-color="#D4AF37"/>
+                        <stop offset="100%" stop-color="#9A7008"/>
+                    </linearGradient>
+                    <linearGradient id="fairy-wing-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#FEF9C3" stop-opacity="0.88"/>
+                        <stop offset="60%" stop-color="#F5D76E" stop-opacity="0.45"/>
+                        <stop offset="100%" stop-color="#D4AF37" stop-opacity="0.22"/>
+                    </linearGradient>
+                </defs>
+
+                <!-- Aura dorée lumineuse -->
+                <circle class="fairy-aura-ring" cx="32" cy="31" r="24" fill="url(#fairy-aura)"/>
+
+                <!-- Aile arrière délicate (profondeur) -->
+                <g class="fairy-wing-back">
+                    <path d="M 34 27 C 39 15, 51 11, 51 20 C 51 26, 42 30, 35 29 Z" fill="url(#fairy-wing-fill)" stroke="#D4AF37" stroke-width="0.9" stroke-opacity="0.65"/>
+                </g>
+
+                <!-- Ailes principales animées -->
+                <g class="fairy-wings">
+                    <path d="M 35 28 C 43 13, 58 10, 56 22 C 55 30, 44 33, 36 30 Z" fill="url(#fairy-wing-fill)" stroke="url(#fairy-gold)" stroke-width="1.2"/>
+                    <path d="M 37 27 C 44 21, 51 19, 53 21" stroke="#FFFBEB" stroke-width="0.8" stroke-linecap="round" opacity="0.8"/>
+                    <path d="M 36 30 C 46 31, 53 38, 48 44 C 44 48, 37 41, 35 33 Z" fill="url(#fairy-wing-fill)" stroke="url(#fairy-gold)" stroke-width="1.1"/>
+                </g>
+
+                <!-- Silhouette raffinée de la fée -->
+                <g class="fairy-body">
+                    <!-- Chignon & tête -->
+                    <circle cx="32.4" cy="15.8" r="1.7" fill="url(#fairy-gold)"/>
+                    <circle cx="29" cy="18.2" r="3.3" fill="url(#fairy-gold)"/>
+                    <!-- Buste & robe fluide -->
+                    <path d="M 28.6 22 C 31.8 23.8, 33.4 27.6, 31.6 33 C 34.4 38.8, 36.2 44.8, 30.8 50.8 C 28.6 45.2, 26.2 42.2, 23.6 45.2 C 24.4 39.2, 26.8 34.8, 27.2 29.4 C 26.2 26.2, 26.8 23.6, 28.6 22 Z" fill="url(#fairy-gold)"/>
+                    <!-- Reflet clair sur la robe -->
+                    <path d="M 29.5 24.5 C 31 28, 30.5 33, 31.5 41" stroke="#FEF9C3" stroke-width="0.9" stroke-linecap="round" opacity="0.65"/>
+                    <!-- Bras tendu & baguette fine -->
+                    <path d="M 27.6 25 C 23.4 24.6, 20 23.2, 16.8 20.6" stroke="url(#fairy-gold)" stroke-width="1.9" stroke-linecap="round"/>
+                    <line x1="16.8" y1="20.6" x2="11.8" y2="15.6" stroke="#B8860B" stroke-width="1.1" stroke-linecap="round"/>
+                </g>
+
+                <!-- Étoile scintillante au bout de la baguette -->
+                <g class="fairy-wand-star">
+                    <path d="M 11.5 9.5 L 12.6 14.1 L 17.2 15.2 L 12.6 16.3 L 11.5 20.9 L 10.4 16.3 L 5.8 15.2 L 10.4 14.1 Z" fill="#F59E0B" stroke="#FEF9C3" stroke-width="0.6"/>
+                </g>
+
+                <!-- Micro-étoiles d'ambiance -->
+                <circle class="fairy-mini-star" cx="20" cy="36" r="1.2" fill="#F59E0B"/>
+                <circle class="fairy-mini-star fairy-mini-star-2" cx="46" cy="50" r="1.1" fill="#D4AF37"/>
+            </svg>
+        </span>
+    </button>
+
+    <!-- Scripts JavaScript interactifs -->
+    <script src="script.js"></script>
+</body>
+</html>
